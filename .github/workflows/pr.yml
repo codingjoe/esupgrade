@@ -6,6 +6,9 @@ on:
       - opened
       - edited
       - reopened
+      - synchronize
+permissions:
+  contents: read
 jobs:
   pr-title:
     name: "PR Title"
@@ -25,3 +28,17 @@ jobs:
       - uses: codingjoe/word-weasel@v1
         with:
           text: ${{ github.event.pull_request.body }}
+  docs:
+    name: "Docs"
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    if: ${{ github.actor != 'dependabot[bot]' }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read docs to gh output
+        id: docs
+        run: |
+          echo "docs=$(find . -type f \( -name '*.md' -o -name '*.rst' \) -not -path './.git/*' -exec cat {} + | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+      - uses: codingjoe/word-weasel@v1
+        with:
+          text: ${{ steps.docs.outputs.docs }}

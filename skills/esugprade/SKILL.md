@@ -1,6 +1,6 @@
 ---
 name: esupgrade
-description: Auto-update JavaScript and TypeScript syntax to new ECMAScript features based on browser support. Use when the user asks to modernize, upgrade, or clean up JavaScript or TypeScript syntax.
+description: Auto-update JavaScript and TypeScript syntax to new ECMAScript features based on browser support. Use when the user asks to update, upgrade, or refresh JavaScript or TypeScript syntax.
 allowed-tools: Bash(npx -y esupgrade *) Read
 ---
 

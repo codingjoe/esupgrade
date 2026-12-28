@@ -16,7 +16,7 @@ curl -sSL https://raw.githubusercontent.com/codingjoe/naming-things/refs/heads/m
 ```
 
 You MUST ALWAYS read the `CONTRIBUTING.md` file before planning or writing any code.
-You MUST ALWAYS search the documentation and amend or update it as necessary.
+You MUST ALWAYS search the documentation and adjust or update it as necessary.
 You MUST ALWAYS check for pre-commit hooks and run them before committing code.
 You MUST ALWAYS ensure that all new code is fully tested with 100% coverage. Unreachable code branches MUST be removed.
 
@@ -37,7 +37,7 @@ Docstrings should be written in present tense imperative mood.
 They must start with a capital letter and end with a period.
 Docstrings must describe the external behavior of the function, class, or method.
 Docstrings should avoid redundant phrases like "This function" or "This method".
-Class docstrings must not repeat the class name or start with a verb since they don't do anything themselves.
+Class docstrings must not repeat the class name or start with a verb since they don't perform an action themselves.
 Avoid code comments unless they describe behavior of 3rd party code or complex algorithms.
 Avoid loops in favor of recursive functions or generator functions.
 Avoid functions or other code inside functions.

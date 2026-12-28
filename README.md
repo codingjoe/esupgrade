@@ -406,7 +406,7 @@ Transformations are limited to when the receiver can be verified as an array (ar
 +function greet(name) { return "Hello " + name; }
 ```
 
-Transforms arrow functions and anonymous function expressions assigned to variables into proper named function declarations. This provides better structure and semantics for top-level functions.
+Transforms arrow functions and anonymous function expressions assigned to variables into named function declarations. This provides clearer structure and semantics for top-level functions.
 
 Functions using `this` or `arguments` are not converted to preserve semantics.
 
